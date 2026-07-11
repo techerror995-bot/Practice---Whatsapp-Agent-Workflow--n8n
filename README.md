@@ -1,90 +1,174 @@
-# Practice - WhatsApp Agent Workflow - n8n
+# 💬 WhatsApp AI Agent Workflow using n8n
 
-## Overview
+A practice AI chatbot workflow built with **n8n**, **WhatsApp**, and **Google Gemini AI**. This project enables users to send messages through WhatsApp and receive AI-generated responses powered by Google Gemini, while maintaining conversation context using built-in memory.
 
-This project is a practice WhatsApp AI Agent workflow built using **n8n automation**.
-The workflow allows users to send messages through WhatsApp and receive AI-generated responses powered by **Google Gemini Chat Model** with integrated conversation memory.
-
----
-
-## Workflow Structure
-
-### Components Used
-
-* **WhatsApp Trigger**
-
-  * Receives incoming WhatsApp messages.
-
-* **AI Agent**
-
-  * Processes user messages and generates intelligent responses.
-
-* **Google Gemini Chat Model**
-
-  * Serves as the AI model for generating replies.
-
-* **Simple Memory**
-
-  * Stores conversation context for better response continuity.
-
-* **Send Message**
-
-  * Sends the AI-generated reply back to the WhatsApp user.
+Developed as part of my **30-Day n8n Automation Portfolio**, this workflow demonstrates the fundamentals of building AI-powered conversational agents with n8n.
 
 ---
 
-## Features
+# 📌 Features
 
-* WhatsApp chatbot automation
-* AI-powered conversations
-* Conversation memory support
-* Workflow automation using n8n
-* Beginner-friendly AI agent setup
-* Easy integration and customization
-
----
-
-## Preview
-
-Workflow Architecture:
-
-* WhatsApp Trigger → AI Agent → Send Message
-* Google Gemini Chat Model connected as AI Model
-* Simple Memory connected for conversation context
+* 💬 Receives messages through WhatsApp
+* 🤖 AI-powered conversations using Google Gemini
+* 🧠 Maintains conversation memory
+* ⚡ Fully automated chatbot workflow
+* 🔄 Supports contextual conversations
+* 🛠 Beginner-friendly AI agent implementation
 
 ---
 
-## Technologies Used
+# 🛠 Technologies Used
 
 * n8n
+* WhatsApp Trigger
+* AI Agent
+* Google Gemini Chat Model
+* Simple Memory
 * WhatsApp API
+
+---
+
+# 📂 Workflow
+
+```text
+WhatsApp Trigger
+        │
+        ▼
+     AI Agent
+     /      \
+    ▼        ▼
+Google Gemini
+Chat Model
+    │
+    ▼
+Simple Memory
+    │
+    ▼
+Send Message
+```
+
+---
+
+# ⚙ Workflow Explanation
+
+## 1. WhatsApp Trigger
+
+Receives incoming messages from WhatsApp users.
+
+**Captured Information**
+
+* Sender
+* Message
+* Timestamp
+
+---
+
+## 2. AI Agent
+
+Processes user messages and manages the conversation flow before generating a response.
+
+---
+
+## 3. Google Gemini Chat Model
+
+Generates intelligent and context-aware responses based on the user's message.
+
+---
+
+## 4. Simple Memory
+
+Stores conversation history to maintain context across multiple interactions.
+
+---
+
+## 5. Send Message
+
+Returns the AI-generated response to the user through WhatsApp.
+
+---
+
+# 📁 Repository Structure
+
+```text
+Practice-WhatsApp-Agent-Workflow/
+│
+├── README.md
+├── workflow.json
+│
+└── screenshots/
+    ├── workflow.png
+    ├── whatsapp-trigger.png
+    ├── ai-agent.png
+    ├── gemini-chat-model.png
+    ├── simple-memory.png
+    ├── send-message.png
+    └── workflow-execution.png
+```
+
+---
+
+# 📷 Screenshots
+
+Include the following screenshots:
+
+* Complete Workflow
+* WhatsApp Trigger
+* AI Agent
+* Google Gemini Chat Model
+* Simple Memory
+* Send Message
+* Workflow Execution
+
+---
+
+# 🎯 Learning Objectives
+
+This project demonstrates:
+
+* WhatsApp Automation
+* AI Agent Development
+* Google Gemini Integration
+* Conversation Memory
+* AI Chatbot Workflows
+* Prompt-Based Conversations
+* n8n Workflow Automation
+
+---
+
+# 🚀 Possible Improvements
+
+* Database-backed memory
+* Voice message support
+* Multi-language conversations
+* Image and document understanding
+* Webhook authentication
+* Integration with CRM systems
+* Human handoff support
+* Analytics dashboard
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+# 🙌 Acknowledgements
+
+* n8n
 * Google Gemini AI
-* Automation Workflows
-* AI Agent System
+* WhatsApp API
 
 ---
 
-## Purpose
+# 👨‍💻 Author
 
-This repository is created for:
+**Belio C. Sinangote**
 
-* Practice and learning
-* Testing AI agent workflows
-* Exploring WhatsApp automation
-* Experimenting with AI integrations in n8n
+BS Information Technology Student
+Cebu Technological University (CTU)
 
----
+GitHub: https://github.com/belioautomation
 
-## Future Improvements
-
-* Add database memory support
-* Integrate multiple AI tools
-* Add voice message handling
-* Improve response speed and optimization
-* Add webhook security and authentication
-
----
-
-## Author
-
-Created for educational and experimental purposes.
+This project is part of my **30-Day n8n Automation Portfolio**, showcasing practical AI-powered workflow automation using n8n and Google Gemini.
